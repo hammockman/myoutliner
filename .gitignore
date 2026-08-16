@@ -1,0 +1,7 @@
+/target
+*.db
+outline.db
+outline.md
+outline.org
+outline.opml
+.DS_Store
